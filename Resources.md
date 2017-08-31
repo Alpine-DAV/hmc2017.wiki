@@ -20,7 +20,7 @@ Links to Relevant Resources
   Video Lectures for 2017 have not be posted yet, but you can find videos and slides from the 2016 program here:
   http://extremecomputingtraining.anl.gov/archive/atpesc-2016/
 
-* Conduit [docs](http://software.llnl.gov/conduit) [source](https://github.com/llnl/conduit)
+* [Conduit](https://github.com/llnl/conduit)
 
 * [Strawman ISAV15  Paper](http://cdux.cs.uoregon.edu/pubs/LarsenISAV.pdf)
   Introduced Strawman, which is evolving into ALPINE.
