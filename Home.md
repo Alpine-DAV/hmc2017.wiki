@@ -24,6 +24,8 @@ Links to Relevant Resources
   Video Lectures for 2017 have not be posted yet, but you can find videos and slides from the 2016 program here:
   http://extremecomputingtraining.anl.gov/archive/atpesc-2016/
 
+* [Random Forest Tutorial](http://blog.yhat.com/posts/random-forests-in-python.html)
+
 ### Project Background and Technologies 
 
 * [Conduit](https://github.com/llnl/conduit)
