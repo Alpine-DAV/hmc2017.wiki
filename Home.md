@@ -5,6 +5,7 @@ Links to Relevant Resources
 
 * [Anaconda Python Software Distribution](https://www.anaconda.com/download/)
   
+### Training Materials 
 
 * [Software Carpentry](https://software-carpentry.org) - Basic tutorials on software development tools
 
@@ -22,6 +23,8 @@ Links to Relevant Resources
 
   Video Lectures for 2017 have not be posted yet, but you can find videos and slides from the 2016 program here:
   http://extremecomputingtraining.anl.gov/archive/atpesc-2016/
+
+### Project Background and Technologies 
 
 * [Conduit](https://github.com/llnl/conduit)
 
