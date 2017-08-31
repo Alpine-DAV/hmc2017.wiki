@@ -28,3 +28,8 @@ Links to Relevant Resources
 * [Info on the ALPINE Exascale Computing Project](http://alpine.dsscale.org/)
 
 * [LULESH Proxy App Info](https://codesign.llnl.gov/lulesh.php)
+
+* [Alkemi](https://computation.llnl.gov/projects/alkemi)
+
+  Machine Learning for ALE Simulation Mesh Management 
+
