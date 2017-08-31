@@ -22,14 +22,11 @@ Links to Relevant Resources
 
 * [Conduit](https://github.com/llnl/conduit)
 
-* [Strawman ISAV15  Paper](http://cdux.cs.uoregon.edu/pubs/LarsenISAV.pdf)
-  Introduced Strawman, which is evolving into ALPINE.
+* [Strawman ISAV15  Paper](http://cdux.cs.uoregon.edu/pubs/LarsenISAV.pdf) - Our paper introducing Strawman, which is evolving into ALPINE.
 
 * [Info on the ALPINE Exascale Computing Project](http://alpine.dsscale.org/)
 
 * [LULESH Proxy App Info](https://codesign.llnl.gov/lulesh.php)
 
-* [Alkemi](https://computation.llnl.gov/projects/alkemi)
-
-  Machine Learning for ALE Simulation Mesh Management 
+* [Alkemi](https://computation.llnl.gov/projects/alkemi) - Machine Learning for ALE Simulation Mesh Management 
 
