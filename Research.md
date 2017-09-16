@@ -34,3 +34,29 @@
         * Use data from failing zones before they failed?
         * Use data from non-failing zones at the time of failure?
         * Does this mesh-correction strategy preserve correct physics?
+
+## The class imbalance problem
+
+[Description of the problem](http://pages.stern.nyu.edu/~fprovost/Papers/skew.PDF)
+* Assumptions made by most ML algorithms:
+    * Maximizing accuracy is the goal (i.e. false negatives are just as bad as false positives)
+    * The classifier will be applied to data with the same distribution as the training set (does not hold for our use case)
+* Possible solution: use a threshold other than 50%. E.g., our model is biased towards predicting good meshes, so call a mesh bad if, say, 10% of the trees vote bad
+    * Suggests combining threshold tuning with other approaches (e.g. sampling and cost-sensitive learning)
+
+[Proposed method for using random trees with imbalanced data](http://statistics.berkeley.edu/sites/default/files/tech-reports/666.pdf)
+* Two typical approaches to class imbalance problem
+    * Cost-sensitive learning: assess a higher cost to misclassifying a member of the minority class into the majority class than vice versa. E.g. calling a bad mesh good is worse than calling a good mesh bad
+    * Sampling techniques
+        * Downsampling: take less samples from the majority class in the training set
+        * Upsampling: duplicate samples of the minority class in the training set
+        * SHRINK: arbitrarily label some samples as being in the minority class (called the “positive region”) then search for the best positive region
+        * SMOTE: generate synthetic examples of the minority class
+* Methodologies for applying these two approaches to random forests
+    * Balanced random forest (BRF)
+        * Train a random forest using a training set with a downsampled majority class
+        * Computationally more efficient than WRF due to the smaller training set
+    * Weighted random forest (WRF)
+        * Assign a higher weight to the minority class than the majority
+        * Use weights to skew GINI and votes
+        * More sensitive to noise due to the weights
