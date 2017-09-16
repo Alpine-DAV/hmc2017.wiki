@@ -60,3 +60,16 @@
         * Assign a higher weight to the minority class than the majority
         * Use weights to skew GINI and votes
         * More sensitive to noise due to the weights
+
+## The ordering problem / online forests
+
+[Online random forests](http://www.vision.cs.chubu.ac.jp/CV-R/pdf/AmirICCVW2009.pdf)
+* Two problems: online bagging, and growing online decision trees
+* Growing a decision tree: 
+    * Each decision node randomly creates some tests and picks the best one based on a quality measurement (entropy, Gini index, etc.)
+        * A test is a pair `(g, theta)` where `g` is a function from samples to scalars (e.g. a feature selector) and `theta` is a threshold for partitioning samples into left and right subtrees based on the value of `g`
+    * Online nodes need to decide when to split. This algorithm uses hyperparameters to decide how many samples a node needs before splitting, and the minimum gain 
+        * Similar to evolving trees and Hoeffding trees 
+* Temporal knowledge weighting: if distribution of data changes over time, this allows unlearning old information
+    * This algorithm discards entire trees, based on their out-of-bag error and age
+
