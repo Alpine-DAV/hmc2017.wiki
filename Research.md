@@ -73,3 +73,14 @@
 * Temporal knowledge weighting: if distribution of data changes over time, this allows unlearning old information
     * This algorithm discards entire trees, based on their out-of-bag error and age
 
+[Mondrian forests &mdash; most efficient online ML model](https://arxiv.org/pdf/1406.2673.pdf)
+* Train a forest full of Mondrian trees
+    * Offers the same classification efficiency of a batch algorithm as N->infinity.
+    * In practice it classified equivalent to the batch algorithm.
+    * Essentially finds the most probable result querying trees for probabilities and summing them. Each one votes on the probability.
+    * Finding the probability occurs by boxing in elements based on dimensionality and location of split to a distribution
+* Mondrian trees - split to form balanced trees
+    * Each node denotes the splitting plane & dimensionality of the split
+* Mondrian Forest Implementation: https://github.com/balajiln/mondrianforest
+* Needs ‘mostly’ relevant features to work properly, can handle some irrelevant
+* Scales with the dimensionality of data
