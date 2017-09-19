@@ -1,5 +1,15 @@
 # Research that the Claremont team has done
 
+## Naive Bayes
+[What is it?](https://www.coursera.org/learn/big-data-machine-learning/lecture/RxaqT/naive-bayes)
+* Probabilistic approach &mdash; estimates probability that a sample has each class
+* Assumes input features are independent
+* Use frequency counts to estimate prior probability of a sample having a given class C (`P(C)`) and probability of seeing a feature vector X given that the sample has class C (`P(X|C)`)
+* Uses Bayes' Theorem and the estimated quantities to compute `P(C|X)` (probability that a sample with feature vector `X` has class `C`
+* Advantages
+    * Simple
+    * Scales well with number of features
+
 ## Random forests
 [What is a random forest?](https://www.stat.berkeley.edu/~breiman/RandomForests/cc_home.htm)
 * Collection of decision trees each constructed from a subset of the data, and each decision tree “votes” for a classification (typically by majority, although that can be adjusted, see below)
