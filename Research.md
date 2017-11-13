@@ -94,3 +94,41 @@
 * Mondrian Forest Implementation: https://github.com/balajiln/mondrianforest
 * Needs ‘mostly’ relevant features to work properly, can handle some irrelevant
 * Scales with the dimensionality of data
+
+## Support Vector Machines
+
+[Introduction](https://docs.opencv.org/2.4/doc/tutorials/ml/introduction_to_svm/introduction_to_svm.html)
+* Separates classes with a hyperplane
+    - Tries to maximize the margin (distance from separating hyperplane to any point)
+* Support vectors: the training points closest to the separating plane on either side
+
+[Scikit Learn Documentation](http://scikit-learn.org/stable/modules/svm.html)
+* Supports non-linear class separators and multi-class classifiction
+* Supports classification and regression
+* Classifiation implementation supports weighted classes for unbalanced data
+
+Online SVMs (Sengupta et al)
+* Improves on an algorithm proposed by Cauwenberghs and Poggio which
+    - Is difficult to parallelize efficiently
+    - Sometimes doesn't terminate
+* Batch algorithm:
+    - Solve an optimization problem that attempts to partition the data while minimizing error and maximizing margin
+    - Optimal solution satisfies 3 condititions (KKT conditions)
+    - Solution parittions training data into 3 categories:
+        + `S`: on-margin support vectors (samples)
+        + `E`: error support vectors
+        + `R`: within-margin vectors
+* Online algorithm:
+    - Basic idea is to iteratively update coefficient of new sample while maintaining KKT conditions
+    - Attempts to update coefficient in largest steps that do not violate KKT
+    - Actual method for updating coefficient is just a lot of math
+    - Requires `S` to be non-empty:
+        + If `S` is empty, tweak the model until a sample from `E` or `R` moves into `S`
+        + (I think) memory requirements are thus linear in the number of samples
+    - Immediate cycling
+        + Edge case where samples cycle back and for between sets without making progress
+        + One case can be fixed by deduping training data
+        + In general, cycling is cased by the update to a coefficient being 0 in a particular iteration. This can be avoided by adding a small perturbation to the coefficient to ensure it is nonzero.
+* Runs efficiently on Intel Xeon Phi Processors
+    - _Shared_ memory parallel (NUMA)
+    - 68 cores with 4 hardware threads each
