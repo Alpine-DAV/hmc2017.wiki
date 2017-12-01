@@ -95,6 +95,15 @@
 * Needs ‘mostly’ relevant features to work properly, can handle some irrelevant
 * Scales with the dimensionality of data
 
+[Classification Using Streaming Random Forests](http://ieeexplore.ieee.org/document/5416722/)
+* What are Streaming Decision Trees?
+    * Have internal, leaf, and frontier nodes, which are nodes that haven't yet been split or turned into leaves
+    * New data moves down the tree until it gets to a frontier node, where it becomes part of the data used to decide on the best attribute and split point for that node
+* What are Streaming Random Forests?
+    * Instead of extracting subsets of data, it selects a block from the stream of size _tree window_
+    * Once a frontier node has seen a block of records of some threshold size, we apply the Hoeffding and Gini tests to decide a split.
+* This paper improves on Streaming Random Forests by allowing them to handle _concept drift_ and allows them to decide when the amount of labeled data is sufficient to build/update the model
+
 ## Support Vector Machines
 
 [Introduction](https://docs.opencv.org/2.4/doc/tutorials/ml/introduction_to_svm/introduction_to_svm.html)
