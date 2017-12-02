@@ -26,7 +26,7 @@ Links to Relevant Resources
 
 * [Random Forest Tutorial](http://blog.yhat.com/posts/random-forests-in-python.html)
 
-* [[LLNL-HPC-Tutorials-and-Docs]] 
+* [[LLNL HPC Tutorials and Docs|LLNL-HPC-Tutorials-and-Docs]] 
 
 ### Project Background and Technologies 
 
