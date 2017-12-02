@@ -15,6 +15,13 @@ To provide read access to everything under a specific directory with others in t
 chgrp -R hmc_17
 chmod -R g+rX
 ```
+To provide read and write access to everything under a specific directory with others in the group you can use:
+```
+chgrp -R hmc_17
+chmod -R g+wrX
+```
+
+
 
 ## Submitting Jobs
 
