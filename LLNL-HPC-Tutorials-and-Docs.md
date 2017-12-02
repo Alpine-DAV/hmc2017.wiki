@@ -37,7 +37,7 @@ mdiag -u <username>
 
 
 ### Submitting an Interactive Job
-``salloc`` - Submit to use resources interactively in a sub shell of your current shell
+``salloc`` Submits a job to use resources interactively in a sub shell of your current shell
 
  Example: Connect to one compute node:
  ```
@@ -45,7 +45,7 @@ mdiag -u <username>
  ```
 
 
-``sxterm`` - Submit to use resources interactively in a new xterm window
+``sxterm`` Submits a job to use resources interactively in a new xterm window
 
  Example:  Obtain an xterm connected to two compute nodes with a total of 16 tasks:  
  ```
@@ -53,13 +53,16 @@ mdiag -u <username>
  ```
 
 ### Submitting a Batch Job
- ``sbatch`` - Submits a job to run in batch
+ ``sbatch`` Submits a job to run in batch
 
 Example: Submit a job to run on two compute nodes
 
 Sbatch Script:
 ```
 #!/bin/bash
+##########
+# my_job.sh
+##########
 #SBATCH -N 2
 #SBATCH -J my_job
 #SBATCH -t 1:00:00
@@ -72,7 +75,7 @@ date
 echo "MY JOB!"
 date
 ```
-Sbatch Command:
+Submit this script using:
 
 ```
 sbatch my_job.sh
