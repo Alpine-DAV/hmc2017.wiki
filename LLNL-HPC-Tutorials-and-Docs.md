@@ -1,4 +1,4 @@
-These webpages require you to log in with your LLNL LC account:
+Here are a few links to LLNL training resources, these webpages require you to log in with your LLNL LC account:
 
 *  [LLNL HPC Training Home](https://hpc.llnl.gov/training/tutorials)
 *  [Job Scheduling using SLURM](https://computing.llnl.gov/tutorials/moab/)
