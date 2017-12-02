@@ -1,8 +1,10 @@
+## Training Resources
 Here are a few links to LLNL training resources, these webpages require you to log in with your LLNL LC account:
 
 *  [LLNL HPC Training Home](https://hpc.llnl.gov/training/tutorials)
 *  [Job Scheduling using SLURM](https://computing.llnl.gov/tutorials/moab/)
 
+## Unix Group for Clinic Work
 For our clinic work we have a shared unix group `hmc_17`, which allows us manage file permissions on LC systems.
 
 We also have a shared workspace directory, where we can store data files, scripts etc:
@@ -13,4 +15,38 @@ To provide read access to everything under a specific directory with others in t
 chgrp -R hmc_17
 chmod -R g+rX
 ```
+
+## Submitting Jobs
+
+You use slurm commands to submit and manage jobs. 
+You can run jobs using one or more compute nodes in batch or interactively.
+
+Most submission commands require a `account`, which is used to track usage (think of it like a bank account you pull out off)
+
+To check which `banks` aka `accounts` you can use, run
+```
+mdiag -u <username>
+```
+
+
+### Interactive
+``salloc`` - Use resources interactively in a sub shell of your current shell
+
+ Example: Connect to one compute node:
+ ```
+ salloc -A <bank>
+ ```
+
+
+``sxterm`` - Use resources interactively in a new xterm window
+
+ Example:  Obtain an xterm connected to two compute node with a total of 16 tasks:  
+ ```
+ sxterm 2 16 -A <bank>
+ ```
+
+### Batch
+ ``sbatch`` - Submit a job to run in batch
+
+
 
