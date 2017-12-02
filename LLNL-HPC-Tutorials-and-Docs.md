@@ -24,9 +24,9 @@ chmod -R g+wrX
 
 
 ## Submitting Jobs
+Clusters provide partitions of compute nodes. You can run jobs using one or more compute nodes in batch or interactively.
 
 You use slurm commands to submit and manage jobs. 
-You can run jobs using one or more compute nodes in batch or interactively.
 
 Most submission commands require a `account`, which is used to track usage (think of it like a bank account you pull out off)
 
@@ -37,7 +37,7 @@ mdiag -u <username>
 
 
 ### Submitting an Interactive Job
-``salloc`` - Use resources interactively in a sub shell of your current shell
+``salloc`` - Submit to use resources interactively in a sub shell of your current shell
 
  Example: Connect to one compute node:
  ```
@@ -45,15 +45,35 @@ mdiag -u <username>
  ```
 
 
-``sxterm`` - Use resources interactively in a new xterm window
+``sxterm`` - Submit to use resources interactively in a new xterm window
 
- Example:  Obtain an xterm connected to two compute node with a total of 16 tasks:  
+ Example:  Obtain an xterm connected to two compute nodes with a total of 16 tasks:  
  ```
  sxterm 2 16 -A <bank>
  ```
 
 ### Submitting a Batch Job
- ``sbatch`` - Submit a job to run in batch
+ ``sbatch`` - Submits a job to run in batch
 
+Example: Submit a job to run on two compute nodes
 
+Sbatch Script:
+```
+#!/bin/bash
+#SBATCH -N 2
+#SBATCH -J my_job
+#SBATCH -t 1:00:00
+#SBATCH -p pbatch
+#SBATCH -A <bank>
+#SBATCH --exclusive
+#SBATCH -o m.out.my_job.%j.%N.txt
 
+date
+echo "MY JOB!"
+date
+```
+Sbatch Command:
+
+```
+sbatch my_job.sh
+```
