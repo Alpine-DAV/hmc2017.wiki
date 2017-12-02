@@ -5,26 +5,25 @@ Here are a few links to LLNL training resources, these webpages require you to l
 *  [Job Scheduling using SLURM](https://computing.llnl.gov/tutorials/moab/)
 
 ## Unix Group for Clinic Work
-For our clinic work we have a shared unix group `hmc_17`, which allows us manage file permissions on LC systems.
+For our clinic work we have a shared unix group `hmc_17`, which allows us manage to file permissions on LC systems.
 
-We also have a shared workspace directory, where we can store data files, scripts etc:
+We also have a shared workspace directory where we can store data files, scripts etc:
 * `/usr/workspace/wsa/hmc_17/`
 
-To provide read access to everything under a specific directory with others in the group you can use:
+To provide read access to everything under a specific directory with others in the group, run:
 ```
 chgrp -R hmc_17
 chmod -R g+rX
 ```
-To provide read and write access to everything under a specific directory with others in the group you can use:
+To provide read and write access to everything under a specific directory with others in the group, run:
 ```
 chgrp -R hmc_17
 chmod -R g+wrX
 ```
 
 
-
 ## Submitting Jobs
-Clusters provide partitions of compute nodes. You can run jobs using one or more compute nodes in batch or interactively.
+You can run jobs using one or more compute nodes in batch or interactively.
 
 You use slurm commands to submit and manage jobs. 
 
@@ -35,6 +34,9 @@ To check which `accounts` you can use, run
 mdiag -u <username>
 ```
 
+Most clusters partition compute nodes into groups for specifics use cases, the two primary partitions used on LLNL clusters are: 
+ * ``pdebug`` for small short jobs for debugging
+ * ``pbatch`` - for larger long running batch jobs)
 
 ### Submitting an Interactive Job
 ``salloc`` Submits a job to use resources interactively in a sub shell of your current shell
