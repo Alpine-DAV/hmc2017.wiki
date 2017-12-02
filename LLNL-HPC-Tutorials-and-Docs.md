@@ -35,8 +35,8 @@ mdiag -u <username>
 ```
 
 Most clusters partition compute nodes into groups for specifics use cases, the two primary partitions used on LLNL clusters are: 
- * ``pdebug`` for small short jobs for debugging
- * ``pbatch`` - for larger long running batch jobs)
+ * ``pdebug`` nodes partition for smaller short running jobs, helpful for quick turn around with debugging
+ * ``pbatch`` nodes available for larger long running batch jobs, usually includes the majority of the nodes in the cluster 
 
 ### Submitting an Interactive Job
 ``salloc`` Submits a job to use resources interactively in a sub shell of your current shell
