@@ -71,7 +71,7 @@ Sbatch Script:
 #SBATCH -p pbatch
 #SBATCH -A <bank>
 #SBATCH --exclusive
-#SBATCH -o m.out.my_job.%j.%N.txt
+#SBATCH -o _sbatch.out.my_job.%j.%N.txt
 
 date
 echo "MY JOB!"
