@@ -30,7 +30,7 @@ You use slurm commands to submit and manage jobs.
 
 Most submission commands require a `account`, which is used to track usage (think of it like a bank account you pull out off)
 
-To check which `banks` aka `accounts` you can use, run
+To check which `accounts` you can use, run
 ```
 mdiag -u <username>
 ```
