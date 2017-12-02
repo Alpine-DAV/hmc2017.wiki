@@ -36,7 +36,7 @@ mdiag -u <username>
 ```
 
 
-### Interactive
+### Submitting an Interactive Job
 ``salloc`` - Use resources interactively in a sub shell of your current shell
 
  Example: Connect to one compute node:
@@ -52,7 +52,7 @@ mdiag -u <username>
  sxterm 2 16 -A <bank>
  ```
 
-### Batch
+### Submitting a Batch Job
  ``sbatch`` - Submit a job to run in batch
 
 
