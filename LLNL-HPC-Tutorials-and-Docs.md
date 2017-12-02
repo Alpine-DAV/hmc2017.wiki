@@ -82,9 +82,10 @@ sbatch my_job.sh
 ```
 
 ## Running MPI applications 
-``srun`` launches an MPI application 
-
 To launch an MPI application in your batch job script or via your interactive job, you use `srun` instead `mpiexec`.
+
+
+``srun`` launches an MPI application 
 
 Example: Launch an MPI application using 16 MPI tasks 
 
