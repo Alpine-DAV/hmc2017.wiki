@@ -120,6 +120,8 @@ sinfo | grep idle
 
 ## Calc Pi Python Example
 
+### Running via sxterm
+
 Here is how to run our calc pi example using an sxterm on surface.llnl.gov
 
 Submit a job to obtain an sxterm:
@@ -158,5 +160,61 @@ Hello! I'm rank 12 from 16 running in total...
 Hello! I'm rank 0 from 16 running in total...
 3.14159265396
 ```
+
+### Running via sxterm
+
+Here is how to run our calc pi example in a batch job on surface.llnl.gov
+
+Sbatch Script:
+```
+#!/bin/bash
+##########
+# my_calc_pi_job.sh
+##########
+#SBATCH -N 2
+#SBATCH -J  my_calc_pi_job
+#SBATCH -t 00:10:00
+#SBATCH -p pbatch
+#SBATCH -A wbronze
+#SBATCH --exclusive
+#SBATCH -o _sbatch.out.my_calc_pi_job.%j.%N.txt
+
+date
+echo "MY CALC PI JOB!"
+cd /g/g24/cyrush/work/hmc2017/examples
+srun -n 16 python calc_pi_mpi.py 
+date
+```
+
+Submit the job
+```
+sbatch my_calc_pi_job.sh
+```
+
+Here are the contents of the output file
+```
+surface86@cyrush:cat _sbatch.out.my_calc_pi_job.2574595.surface83.txt 
+Sat Dec  2 13:01:39 PST 2017
+MY CALC PI JOB!
+Hello! I'm rank 1 from 16 running in total...
+Hello! I'm rank 3 from 16 running in total...
+Hello! I'm rank 5 from 16 running in total...
+Hello! I'm rank 7 from 16 running in total...
+Hello! I'm rank 9 from 16 running in total...
+Hello! I'm rank 2 from 16 running in total...
+Hello! I'm rank 6 from 16 running in total...
+Hello! I'm rank 4 from 16 running in total...
+Hello! I'm rank 0 from 16 running in total...
+3.14159265396
+Hello! I'm rank 11 from 16 running in total...
+Hello! I'm rank 13 from 16 running in total...
+Hello! I'm rank 15 from 16 running in total...
+Hello! I'm rank 10 from 16 running in total...
+Hello! I'm rank 14 from 16 running in total...
+Hello! I'm rank 8 from 16 running in total...
+Hello! I'm rank 12 from 16 running in total...
+Sat Dec  2 13:01:45 PST 2017
+```
+
 
 
