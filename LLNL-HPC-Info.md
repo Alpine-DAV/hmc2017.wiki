@@ -161,7 +161,7 @@ Hello! I'm rank 0 from 16 running in total...
 3.14159265396
 ```
 
-### Running via sxterm
+### Running in batch using sbatch
 
 Here is how to run our calc pi example in a batch job on surface.llnl.gov
 
