@@ -94,3 +94,28 @@ Example: Launch an MPI application using 16 MPI tasks
 ```
 srun -n 16 my_app
 ```
+
+## Managing Jobs
+
+``squeue`` shows jobs in the queue or running
+
+Example: Check your jobs in the queue
+```
+squeue | grep <username>
+```
+
+``scancel`` cancels a job by job id
+
+Example: Cancel a job
+```
+scancel <jobid>
+```
+
+``sinfo`` shows info about nodes in partitions 
+
+Example: Find the number of idle nodes
+```
+sinfo | grep idle
+```
+
+
