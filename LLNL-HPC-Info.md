@@ -225,3 +225,6 @@ Sat Dec  2 13:01:45 PST 2017
 * Totalview
 * DDT 
 
+## Parallel File Systems (lustre)
+* /p/lscratchd/<username>
+
