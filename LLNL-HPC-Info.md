@@ -216,5 +216,12 @@ Hello! I'm rank 12 from 16 running in total...
 Sat Dec  2 13:01:45 PST 2017
 ```
 
+## Editors
 
+* vi 
+* /usr/global/tools/sublime_text_3/sublime_text
+
+## Parallel Debuggers
+* Totalview
+* DDT 
 
