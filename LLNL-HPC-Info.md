@@ -229,3 +229,21 @@ Sat Dec  2 13:01:45 PST 2017
 ## Parallel File Systems (lustre)
 * /p/lscratchd/<username>
 
+## TPL Installs for Ascent on LC Systems
+### Chaos5 (Surface)
+
+Python:
+```
+/usr/workspace/wsa/hmc_17/tpls/chaos_5_x86_64_ib/spack/opt/spack/linux-rhel6-x86_64/gcc-4.9.3/python-2.7.14-fugu7bypo3viu73fx2fafi4si6lmbpdw/bin/python
+```
+Includes:
+* numpy
+* scipy
+* scikit-learn
+* cython
+
+Host-config file with all Ascent TPLS:
+```
+/usr/workspace/wsa/hmc_17/tpls/chaos_5_x86_64_ib/surface86-chaos_5_x86_64_ib-gcc\@4.9.3-ascent.cmake 
+```
+
