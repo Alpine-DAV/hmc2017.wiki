@@ -241,6 +241,7 @@ Includes:
 * scipy
 * scikit-learn
 * cython
+* scikit-garden (https://github.com/jbearer/scikit-garden)
 
 Host-config file with all Ascent TPLS:
 ```
