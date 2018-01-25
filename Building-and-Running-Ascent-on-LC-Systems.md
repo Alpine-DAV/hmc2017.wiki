@@ -109,6 +109,9 @@ Every 10 cycles, you should see something like the following printed:
 }
 ```
 
+This script is executed on each MPI task, ``input()`` provides each task's published data. 
+This is a Conduit Node that conforms to the mesh blueprint. 
+
 You can change ``my_python_extract.py`` to execute your logic
 
 ### Using MPI in your python script
