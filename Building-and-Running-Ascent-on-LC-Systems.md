@@ -111,4 +111,17 @@ Every 10 cycles, you should see something like the following printed:
 
 You can change ``my_python_extract.py`` to execute your logic
 
+### Using MPI in your python script
 
+```
+#
+# basic python example that uses mpi
+#
+from mpi4py import MPI
+comm = MPI.Comm.f2py(ascent_mpi_comm_id())
+# comm is an mpi4py communicator instance 
+print('Mpi Comm Size = {}'.format(comm.Get_size()))
+
+v = input()
+print(v["state"])
+```
