@@ -83,7 +83,7 @@ Create file ``my_python_extract.py``, with the following:
 #
 # most basic python example 
 #
-v = input()
+v = ascent_data()
 print(v["state"])
 ```
 
@@ -125,6 +125,6 @@ comm = MPI.Comm.f2py(ascent_mpi_comm_id())
 # comm is an mpi4py communicator instance 
 print('Mpi Comm Size = {}'.format(comm.Get_size()))
 
-v = input()
+v = ascent_data()
 print(v["state"])
 ```
