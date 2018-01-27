@@ -43,7 +43,9 @@ If all goes well, ascent will render to the file ``out_ascent_render_3d.png``
 Just in case it helps, you can read all about the build options in the Ascent docs:
 http://ascent.readthedocs.io/en/latest/BuildingAscent.html
 
-## Running your own Python Script in Cloverleaf 3D (WIP -- Cyrus is still testing)
+## Running your own Python Script in Cloverleaf 3D
+
+Note: Our tutorial docs provide a more detailed example: http://ascent.readthedocs.io/en/latest/Tutorial.html#demo-4-custom-python-extracts
 
 Cloverleaf installs to:
 
