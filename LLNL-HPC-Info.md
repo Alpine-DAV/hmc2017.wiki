@@ -1,3 +1,5 @@
+https://lc.llnl.gov
+
 ## Training Resources
 Here are a few links to LLNL training resources, these webpages require you to log in with your LLNL LC account:
 
